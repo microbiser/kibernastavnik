@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f8fcff"/><stop offset="1" stop-color="#eef7ff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#dff3ff"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe7a3"/><stop offset="1" stop-color="#ffc857"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2f8ff"/><stop offset=".5" stop-color="#9aa8bd"/><stop offset="1" stop-color="#e2ecf8"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#2a4160" flood-opacity=".2"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="130" cy="200" r="230" fill="#dff3ff"/>
+  <circle cx="690" cy="260" r="210" fill="#ffe4e9"/>
+  <circle cx="640" cy="850" r="250" fill="#fff1d6"/>
+  <g fill="#cfe4ff" opacity=".55">
+    <circle cx="100" cy="440" r="6"/><circle cx="690" cy="120" r="5"/><circle cx="740" cy="620" r="6"/>
+    <circle cx="80" cy="760" r="5"/><circle cx="300" cy="110" r="4"/>
+  </g>
+
+  <!-- банковская карта -->
+  <g transform="translate(400 470) rotate(-7)" filter="url(#shadow)">
+    <rect x="-320" y="-200" width="640" height="400" rx="36" fill="#b7c9dd" transform="translate(0 34)"/>
+    <rect x="-320" y="-200" width="640" height="400" rx="36" fill="#cfe0f1" transform="translate(0 18)"/>
+    <rect x="-320" y="-200" width="640" height="400" rx="36" fill="url(#card)"/>
+
+    <rect x="-270" y="-136" width="92" height="66" rx="12" fill="url(#chip)"/>
+    <path d="M-270 -104h92M-226 -136v66M-270 -118h20v38h-20M-198 -118h20v38h-20" stroke="#b47a16" stroke-width="3" opacity=".55"/>
+
+    <path d="M96 -132c20 0 36 16 36 36s-16 36-36 36M96 -112c11 0 20 9 20 20s-9 20-20 20M96 -92c4 0 7 3 7 7s-3 7-7 7" stroke="#8fa4c2" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+    <rect x="-270" y="44" width="250" height="18" rx="9" fill="#9fb2ca"/>
+    <rect x="-270" y="82" width="180" height="14" rx="7" fill="#c9d6e6"/>
+    <rect x="-270" y="122" width="110" height="12" rx="6" fill="#dbe7f5"/>
+
+    <circle cx="220" cy="-110" r="48" fill="#ef5b78" opacity=".35"/>
+    <circle cx="170" cy="-110" r="48" fill="#ffc857" opacity=".45"/>
+
+    <circle cx="286" cy="-190" r="26" fill="#ef5b78"/>
+    <path d="M286 -204v16M286 -182h.01" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- наручники -->
+  <g transform="translate(420 700) rotate(-7)" filter="url(#shadow)">
+    <circle cx="-118" cy="0" r="88" fill="none" stroke="url(#metal)" stroke-width="22"/>
+    <circle cx="118" cy="0" r="88" fill="none" stroke="url(#metal)" stroke-width="22"/>
+    <path d="M-30 0h60" stroke="url(#metal)" stroke-width="22"/>
+    <path d="M-118 -88v-26M118 -88v-26" stroke="#9aa8bd" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="-118" cy="-114" r="14" fill="#e2ecf8" stroke="#9aa8bd" stroke-width="4"/>
+    <circle cx="118" cy="-114" r="14" fill="#e2ecf8" stroke="#9aa8bd" stroke-width="4"/>
+  </g>
+
+  <!-- монеты -->
+  <g transform="translate(690 650)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="48" fill="url(#chip)"/>
+    <circle cx="0" cy="0" r="32" fill="#fff3c9"/>
+    <path d="M0 -16v32M-10 -8h14a7 7 0 010 14h-8a7 7 0 000 14h14" stroke="#b47a16" stroke-width="5" fill="none"/>
+  </g>
+  <g transform="translate(720 750)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="32" fill="url(#chip)"/>
+    <circle cx="0" cy="0" r="20" fill="#fff3c9"/>
+  </g>
+
+  <!-- перевод -->
+  <g transform="translate(180 760)" filter="url(#shadow)">
+    <rect x="-70" y="-46" width="140" height="92" rx="22" fill="#fff"/>
+    <path d="M-32 0h58M8 -16l22 16-22 16" stroke="#2f9ee8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- щит -->
+  <g transform="translate(160 300)" filter="url(#shadow)">
+    <path d="M0 -72l60 24v38c0 38-24 64-60 80-36-16-60-42-60-80v-38L0-72z" fill="#dff8f2" stroke="#9fd8cb" stroke-width="3"/>
+    <path d="M-26 -6l16 16 38-42" stroke="#00b894" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

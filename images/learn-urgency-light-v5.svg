@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffaf3"/><stop offset="1" stop-color="#fff4e8"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff1d6"/>
+    </linearGradient>
+    <linearGradient id="bell" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffd08a"/><stop offset="1" stop-color="#ff8a5c"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#4a3a24" flood-opacity=".18"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="130" cy="200" r="230" fill="#ffe4c4"/>
+  <circle cx="690" cy="260" r="210" fill="#ffe4e9"/>
+  <circle cx="640" cy="850" r="250" fill="#dff8f2"/>
+  <g fill="#ffd7a8" opacity=".55">
+    <circle cx="100" cy="440" r="6"/><circle cx="690" cy="120" r="5"/><circle cx="740" cy="620" r="6"/>
+    <circle cx="80" cy="760" r="5"/><circle cx="300" cy="110" r="4"/>
+  </g>
+
+  <!-- лучи давления -->
+  <g stroke="#ff9a74" stroke-width="8" stroke-linecap="round" opacity=".65">
+    <path d="M400 80v-36M400 830v36M90 470H54M746 470h36"/>
+    <path d="M180 250l-26-26M620 690l26 26M620 250l26-26M180 690l-26 26"/>
+  </g>
+
+  <!-- будильник -->
+  <g transform="translate(400 460)" filter="url(#shadow)">
+    <ellipse cx="0" cy="330" rx="250" ry="42" fill="#e8d4b8" opacity=".55" filter="url(#soft)"/>
+
+    <!-- звонки -->
+    <g>
+      <path d="M-236 -150c-58-46-116 8-82 58 28 38 74 28 104-8l-22-50z" fill="url(#bell)" stroke="#c9622e" stroke-width="3"/>
+      <path d="M236 -150c58-46 116 8 82 58-28 38-74 28-104-8l22-50z" fill="url(#bell)" stroke="#c9622e" stroke-width="3"/>
+      <circle cx="-272" cy="-106" r="16" fill="#ffd08a"/>
+      <circle cx="272" cy="-106" r="16" fill="#ffd08a"/>
+    </g>
+
+    <!-- корпус -->
+    <circle cx="0" cy="0" r="270" fill="#e8d4b8"/>
+    <circle cx="0" cy="-10" r="270" fill="#fffaf3"/>
+    <circle cx="0" cy="-18" r="270" fill="url(#face)"/>
+    <circle cx="0" cy="-18" r="270" fill="none" stroke="#ff8a5c" stroke-width="16"/>
+    <circle cx="0" cy="-18" r="232" fill="none" stroke="#f0dfc8" stroke-width="3"/>
+
+    <!-- метки -->
+    <g stroke="#b9895a" stroke-width="6" stroke-linecap="round">
+      <path d="M0 -238v-18M0 202v18M-260 -18h-18M260 -18h18"/>
+      <path d="M184 -202l13-13M184 166l13 13M-184 -202l-13-13M-184 166l-13 13" opacity=".55"/>
+    </g>
+
+    <!-- стрелки -->
+    <path d="M0 -18V-170" stroke="#1b2440" stroke-width="12" stroke-linecap="round"/>
+    <path d="M0 -18l100 70" stroke="#ef5b78" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="0" cy="-18" r="16" fill="#ff8a5c"/>
+    <circle cx="0" cy="-18" r="7" fill="#1b2440"/>
+
+    <!-- тревожные точки -->
+    <g fill="#ef5b78">
+      <circle cx="-190" cy="-110" r="7"/><circle cx="190" cy="-110" r="7"/>
+      <circle cx="-190" cy="80" r="7"/><circle cx="190" cy="80" r="7"/>
+    </g>
+  </g>
+
+  <!-- уведомления -->
+  <g transform="translate(160 300) rotate(-7)" filter="url(#shadow)">
+    <rect x="-88" y="-50" width="176" height="100" rx="20" fill="#fff"/>
+    <circle cx="-52" cy="0" r="18" fill="#ffe4e9"/>
+    <path d="M-52 -10v14M-52 12h.01" stroke="#ef5b78" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-22" y="-18" width="82" height="9" rx="4.5" fill="#9fb2ca"/>
+    <rect x="-22" y="-2" width="58" height="8" rx="4" fill="#c9d6e6"/>
+    <rect x="-22" y="14" width="70" height="8" rx="4" fill="#c9d6e6"/>
+    <circle cx="72" cy="-36" r="13" fill="#ef5b78"/>
+  </g>
+
+  <g transform="translate(650 320) rotate(7)" filter="url(#shadow)">
+    <rect x="-82" y="-46" width="164" height="92" rx="20" fill="#fff"/>
+    <rect x="-58" y="-22" width="80" height="9" rx="4.5" fill="#9fb2ca"/>
+    <rect x="-58" y="-6" width="54" height="8" rx="4" fill="#c9d6e6"/>
+    <circle cx="50" cy="-6" r="20" fill="#ffe4c4"/>
+    <path d="M50 -18v12l10 6" stroke="#c9622e" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(600 720) rotate(5)" filter="url(#shadow)">
+    <rect x="-70" y="-42" width="140" height="84" rx="18" fill="#fff"/>
+    <rect x="-48" y="-18" width="72" height="9" rx="4.5" fill="#9fb2ca"/>
+    <rect x="-48" y="-2" width="44" height="8" rx="4" fill="#c9d6e6"/>
+    <circle cx="48" cy="0" r="14" fill="#ef5b78"/>
+  </g>
+
+  <!-- пауза -->
+  <g transform="translate(160 700)" filter="url(#shadow)">
+    <rect x="-62" y="-62" width="124" height="124" rx="28" fill="#dff8f2" stroke="#9fd8cb" stroke-width="3"/>
+    <path d="M-14 -24v48M14 -24v48" stroke="#00b894" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

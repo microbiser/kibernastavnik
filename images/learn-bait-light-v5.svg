@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffaf3"/><stop offset="1" stop-color="#fff1f5"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eaf4ff"/><stop offset="1" stop-color="#d8e9fb"/>
+    </linearGradient>
+    <linearGradient id="gift" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe7a3"/><stop offset="1" stop-color="#ffc857"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#4a3242" flood-opacity=".18"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="130" cy="200" r="230" fill="#ffe8ee"/>
+  <circle cx="690" cy="260" r="210" fill="#fff1d6"/>
+  <circle cx="640" cy="850" r="250" fill="#dff8f2"/>
+  <g fill="#ffd7a8" opacity=".55">
+    <circle cx="100" cy="440" r="6"/><circle cx="690" cy="120" r="5"/><circle cx="740" cy="620" r="6"/>
+    <circle cx="80" cy="760" r="5"/><circle cx="300" cy="110" r="4"/>
+  </g>
+
+  <!-- карточка объявления -->
+  <g transform="translate(410 460) rotate(3)" filter="url(#shadow)">
+    <rect x="-272" y="-332" width="544" height="664" rx="34" fill="#c9d6e6" transform="translate(0 30)"/>
+    <rect x="-272" y="-332" width="544" height="664" rx="34" fill="#dbe7f5" transform="translate(0 16)"/>
+    <rect x="-272" y="-332" width="544" height="664" rx="34" fill="#ffffff"/>
+
+    <rect x="-244" y="-304" width="488" height="300" rx="22" fill="url(#photo)"/>
+    <rect x="-150" y="-278" width="154" height="220" rx="26" fill="#8fa8c4"/>
+    <rect x="-138" y="-266" width="130" height="196" rx="17" fill="#e8f6ff"/>
+    <circle cx="-73" cy="-174" r="28" fill="#ffffff" opacity=".75"/>
+    <rect x="-104" y="-112" width="62" height="7" rx="3.5" fill="#bcd7f0"/>
+    <circle cx="-73" cy="-246" r="5" fill="#5f7692"/>
+
+    <rect x="-244" y="22" width="220" height="16" rx="8" fill="#9fb2ca"/>
+    <rect x="-244" y="54" width="150" height="13" rx="6.5" fill="#c9d6e6"/>
+    <rect x="-244" y="86" width="190" height="11" rx="5.5" fill="#dbe7f5"/>
+
+    <rect x="30" y="22" width="180" height="52" rx="14" fill="#ffe7a3"/>
+    <rect x="46" y="36" width="84" height="12" rx="6" fill="#b47a16"/>
+    <rect x="46" y="55" width="48" height="9" rx="4.5" fill="#d9a63c"/>
+
+    <rect x="-244" y="134" width="488" height="56" rx="14" fill="#ef5b78"/>
+    <rect x="-140" y="154" width="280" height="16" rx="8" fill="#ffffff" opacity=".9"/>
+
+    <circle cx="244" cy="-300" r="26" fill="#ef5b78"/>
+    <path d="M244 -314v16M244 -292h.01" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- ценник -->
+  <g transform="translate(210 760) rotate(-12)" filter="url(#shadow)">
+    <path d="M-130 -58h180l46 58-46 58H-130z" fill="#ffc857" stroke="#d99a18" stroke-width="3"/>
+    <circle cx="-102" cy="0" r="13" fill="#fff3c9"/>
+    <path d="M-72 -20h78M-72 0h52M-72 20h66" stroke="#9a6200" stroke-width="8" stroke-linecap="round" opacity=".65"/>
+    <path d="M96 -58l46 58-46 58" fill="#e8a91e" opacity=".6"/>
+  </g>
+
+  <!-- подарок и капкан -->
+  <g transform="translate(610 760)" filter="url(#shadow)">
+    <rect x="-96" y="-76" width="192" height="152" rx="18" fill="url(#gift)"/>
+    <rect x="-110" y="-112" width="220" height="52" rx="14" fill="#ffe7a3"/>
+    <rect x="-20" y="-112" width="40" height="188" fill="#ef5b78" opacity=".9"/>
+    <path d="M0 -112c-36-48-82-22-64 14 11 20 44 14 64-14z" fill="#ff9fb2"/>
+    <path d="M0 -112c36-48 82-22 64 14-11 20-44 14-64-14z" fill="#ff9fb2"/>
+    <circle cx="0" cy="-112" r="14" fill="#ef5b78"/>
+  </g>
+  <g transform="translate(610 900)">
+    <path d="M-116 0a116 116 0 00232 0" fill="none" stroke="#9aa8bd" stroke-width="10"/>
+    <path d="M-104 0l-3 18 16-8zM-70 0l-2 22 15-14zM-34 0l2 24 12-18zM0 0l5 26 9-20zM34 0l8 24 6-20zM70 0l11 22 2-20zM104 0l14 18-5-18z" fill="#c9d4e3"/>
+  </g>
+
+  <!-- пакет -->
+  <g transform="translate(160 430) rotate(-8)" filter="url(#shadow)">
+    <path d="M-58 -64h116l-10 150H-48l-10-150z" fill="#ffffff"/>
+    <path d="M-22 -64c0-30 10-44 22-44s22 14 22 44" stroke="#ef5b78" stroke-width="6" fill="none"/>
+    <circle cx="0" cy="14" r="20" fill="#ffe8ee"/>
+    <path d="M-9 14l7 7 13-15" stroke="#00b894" stroke-width="6" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <g transform="translate(690 300)">
+    <rect x="-58" y="-34" width="116" height="68" rx="20" fill="#fff" filter="url(#shadow)"/>
+    <circle cx="-22" cy="0" r="10" fill="#f2a51a"/>
+    <path d="M6 -10h32M6 0h22M6 10h28" stroke="#1b2440" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  </g>
+</svg>

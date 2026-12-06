@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f8fcff"/><stop offset="1" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef7ff"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e8f4ff"/><stop offset="1" stop-color="#d7e9fb"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="30" stdDeviation="30" flood-color="#2a4160" flood-opacity=".18"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="130" cy="200" r="230" fill="#dff8f2"/>
+  <circle cx="690" cy="260" r="210" fill="#e8e2ff"/>
+  <circle cx="640" cy="850" r="250" fill="#fff1d6"/>
+  <g fill="#cfe4ff" opacity=".55">
+    <circle cx="100" cy="440" r="6"/><circle cx="690" cy="120" r="5"/><circle cx="740" cy="620" r="6"/>
+    <circle cx="80" cy="760" r="5"/><circle cx="300" cy="110" r="4"/>
+  </g>
+
+  <!-- окно браузера -->
+  <g transform="translate(400 500) rotate(-4)" filter="url(#shadow)">
+    <rect x="-312" y="-262" width="624" height="524" rx="34" fill="#c4d6e8" transform="translate(0 30)"/>
+    <rect x="-312" y="-262" width="624" height="524" rx="34" fill="#d7e5f3" transform="translate(0 16)"/>
+    <rect x="-312" y="-262" width="624" height="524" rx="34" fill="#ffffff"/>
+    <rect x="-312" y="-262" width="624" height="72" rx="34" fill="url(#top)"/>
+    <rect x="-312" y="-206" width="624" height="16" fill="url(#top)"/>
+
+    <circle cx="-274" cy="-226" r="7" fill="#ef5b78"/>
+    <circle cx="-250" cy="-226" r="7" fill="#f2a51a"/>
+    <circle cx="-226" cy="-226" r="7" fill="#00b894"/>
+
+    <rect x="-190" y="-240" width="420" height="30" rx="15" fill="#ffffff"/>
+    <circle cx="-168" cy="-225" r="9" fill="#dbe7f5"/>
+    <path d="M-172 -229v8M-168 -229v8" stroke="#8fa4c2" stroke-width="3"/>
+    <rect x="-146" y="-231" width="120" height="10" rx="5" fill="#9fb2ca"/>
+    <rect x="-20" y="-231" width="70" height="10" rx="5" fill="#c9d6e6"/>
+
+    <!-- форма входа -->
+    <rect x="-230" y="-128" width="300" height="54" rx="12" fill="#f5faff" stroke="#dbe7f5"/>
+    <rect x="-230" y="-54" width="300" height="54" rx="12" fill="#f5faff" stroke="#dbe7f5"/>
+    <rect x="-210" y="-108" width="94" height="10" rx="5" fill="#c9d6e6"/>
+    <rect x="-210" y="-34" width="72" height="10" rx="5" fill="#c9d6e6"/>
+    <circle cx="-196" cy="-76" r="7" fill="#2f9ee8"/>
+    <circle cx="-196" cy="-2" r="7" fill="#7c5cff"/>
+    <rect x="-230" y="28" width="156" height="52" rx="12" fill="#2f9ee8"/>
+    <rect x="-204" y="47" width="104" height="12" rx="6" fill="#ffffff" opacity=".9"/>
+
+    <!-- крючок -->
+    <path d="M128 -128c86 0 126 46 126 104 0 46-26 80-68 100" stroke="#7c5cff" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <path d="M160 10c-24 12-38 34-38 60 0 30 24 54 54 54 24 0 42-14 50-34" stroke="#7c5cff" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <path d="M234 110l-30 3 15 26 23-22-8-7z" fill="#7c5cff"/>
+
+    <!-- предупреждение -->
+    <circle cx="252" cy="-196" r="42" fill="#ffe4e9"/>
+    <path d="M252 -214v26M252 -178h.01" stroke="#ef5b78" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- щит -->
+  <g transform="translate(150 720)" filter="url(#shadow)">
+    <path d="M0 -78l64 26v40c0 40-26 68-64 86-38-18-64-46-64-86v-40L0-78z" fill="#dff8f2" stroke="#9fd8cb" stroke-width="3"/>
+    <path d="M-28 -6l18 18 40-46" stroke="#00b894" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- курсор -->
+  <g transform="translate(560 780)" filter="url(#shadow)">
+    <path d="M0 0l22 58 11-24 26-7L0 0z" fill="#ffffff" stroke="#1b2440" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(120 300)">
+    <rect x="-58" y="-34" width="116" height="68" rx="20" fill="#fff" filter="url(#shadow)"/>
+    <circle cx="-22" cy="0" r="10" fill="#2f9ee8"/>
+    <path d="M6 -10h32M6 0h22M6 10h28" stroke="#1b2440" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  </g>
+</svg>
