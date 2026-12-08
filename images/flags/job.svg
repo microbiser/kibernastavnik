@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
-  <rect x="18" y="30" width="58" height="42" rx="7" fill="#bff3d2" stroke="#1b1720" stroke-width="5" transform="rotate(-6 47 51)"/>
-  <circle cx="47" cy="51" r="10" fill="#fff3c9" stroke="#1b1720" stroke-width="3"/>
-  <rect x="48" y="58" width="54" height="34" rx="6" fill="#8b7cff" stroke="#1b1720" stroke-width="5"/>
-  <rect x="60" y="66" width="20" height="12" rx="3" fill="#ffc857"/>
-  <path d="M54 82h42" stroke="#e8e2ff" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="92" cy="28" r="14" fill="#ffc857" stroke="#1b1720" stroke-width="4"/>
-  <path d="M92 20v16M86 28h12" stroke="#7a5b16" stroke-width="3" stroke-linecap="round"/>
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 15H30V28C30 29.1046 29.1046 30 28 30H4C2.89543 30 2 29.1046 2 28V15Z" fill="#8C5543"/>
+<path d="M11.1 9H4C2.89543 9 2 9.89543 2 11V15C2 17.2091 3.79086 19 6 19H26C28.2091 19 30 17.2091 30 15V11C30 9.89543 29.1046 9 28 9H20.9C20.4367 6.71776 18.419 5 16 5C13.581 5 11.5633 6.71776 11.1 9ZM13.1707 9C13.5825 7.83481 14.6938 7 16 7C17.3062 7 18.4175 7.83481 18.8293 9H13.1707Z" fill="#6D4534"/>
+<path d="M13 19L16 18L19 19V21C19 21.5523 18.5523 22 18 22H14C13.4477 22 13 21.5523 13 21V19Z" fill="#D3883E"/>
+<path d="M13 18C13 17.4477 13.4477 17 14 17H18C18.5523 17 19 17.4477 19 18V19H13V18Z" fill="#E19747"/>
 </svg>
